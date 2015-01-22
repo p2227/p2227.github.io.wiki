@@ -2,6 +2,6 @@
 
 wiki目录
 
-读书笔记
+### 读书笔记
 
-[JS 高级程序设计](https://github.com/p2227/p2227.github.io/wiki/article-note-for-js)
+* [JS 高级程序设计](https://github.com/p2227/p2227.github.io/wiki/article-note-for-js)
