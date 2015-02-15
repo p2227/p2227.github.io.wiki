@@ -21,16 +21,27 @@ WebGL是canvas的3D上下文，规范还比较新
 **历史状态管理**接触得比较多
 
 * 第17章 错误管理 
+
 目前较流行开发人员工具，此章弱化
 
-* 第18章，Js与XML
-* 第19章，E4X
+* 第18章，Js与XML；第19章，E4X
+
 主都是讲述在JS环境下操作XML，先过一遍，等项目有需要的时候重补
+
 ------------------
 
 ### 第20章 JSON
 20.2.2 序列化选项，P566
-JSON.stringify(object,filter,padding)
-filter可以是一个数组，只过滤出object中相应的key集合
-filter也可以是一个函数，两个参数key,value，决定怎么序列化
-padding是 缩进字符，可以是空白，制表符或其他符号，不超过10字符
+
+JSON.stringify(object,filter/replacer,padding)
+* filter/replacer可以是一个数组，只过滤出object中相应的key集合
+* filter/replacer也可以是一个函数，有两个参数key,value，决定怎么序列化
+* padding是 缩进字符，可以是空白，制表符或其他符号，不超过10字符
+
+object.toJSON() 定义特定对象序列化的方法
+
+JSON.parse(string,reviver)
+* reviver 是一个函数，有两个参数key,value，决定怎么还原JSON字符串，如果返回undefined，则会删除特定键值 
+
+
+### 第21章 ajax与Comet
