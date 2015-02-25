@@ -45,3 +45,13 @@ JSON.parse(string,reviver)
 
 
 ### 第21章 ajax与Comet
+
+xhr.send(请求主体的数据，get请求可以写null，post则写相应的请求主体数据)
+
+xhr.setRequestHeader("Content-Type","application/x-www-form-urlencoded");
+
+XMLHttpRequest 2级 定义了进度事件，其中progress事件有百分比API
+
+跨域技术：图像Ping,JSONP(最经典),Comet,Web Scokets等，目前接触得比较少，但鉴于面试很经常遇到，*需要整理*
+
+### 第22章 高级技巧
