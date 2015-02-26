@@ -33,25 +33,63 @@ WebGL是canvas的3D上下文，规范还比较新
 ### 第20章 JSON
 20.2.2 序列化选项，P566
 
-JSON.stringify(object,filter/replacer,padding)
+`JSON.stringify(object,filter/replacer,padding)`
 * filter/replacer可以是一个数组，只过滤出object中相应的key集合
 * filter/replacer也可以是一个函数，有两个参数key,value，决定怎么序列化
 * padding是 缩进字符，可以是空白，制表符或其他符号，不超过10字符
 
-object.toJSON() 定义特定对象序列化的方法
+`object.toJSON()` 定义特定对象序列化的方法
 
-JSON.parse(string,reviver)
+`JSON.parse(string,reviver)`
 * reviver 是一个函数，有两个参数key,value，决定怎么还原JSON字符串，如果返回undefined，则会删除特定键值 
 
 
 ### 第21章 ajax与Comet
 
-xhr.send(请求主体的数据，get请求可以写null，post则写相应的请求主体数据)
+`xhr.send(请求主体的数据，get请求可以写null，post则写相应的请求主体数据);`
 
-xhr.setRequestHeader("Content-Type","application/x-www-form-urlencoded");
+`xhr.setRequestHeader("Content-Type","application/x-www-form-urlencoded");`
 
 XMLHttpRequest 2级 定义了进度事件，其中progress事件有百分比API
 
 跨域技术：图像Ping,JSONP(最经典),Comet,Web Scokets等，目前接触得比较少，但鉴于面试很经常遇到，*需要整理*
 
 ### 第22章 高级技巧
+
+`var isNativeJSON = window.JSON && Object.prototype.toString.call(JSON) === "[object JSON]";`
+
+作用域安全函数，要注意用原型链继承
+
+```javascript
+function Person(name,age,job){
+if (this instanceof Person){
+    this.name = name;
+    this.age = age;
+    this.job = job;
+    } else {
+        return new Person(name,age,job)
+    }
+}
+```
+
+惰性载入函数，对于有分支判断的情况，在判断完分支后直接把结果函数赋值出去 P600
+
+函数绑定
+
+原生有`Function.prototype.bind`，也可以这样实现
+
+```javascript
+Function.prototype.mybind = function(content){ 
+    var that = this;
+    return function(){ 
+        return that.apply(content,arguments) 
+    } 
+}
+
+var obj1 = { prop:1};
+
+var obj2 = { prop:2,fn:function(){ return this.prop} };
+
+console.log(obj2.fn.mybind(obj1)()); //1
+```
+
