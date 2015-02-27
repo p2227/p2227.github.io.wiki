@@ -43,6 +43,7 @@ WebGL是canvas的3D上下文，规范还比较新
 `JSON.parse(string,reviver)`
 * reviver 是一个函数，有两个参数key,value，决定怎么还原JSON字符串，如果返回undefined，则会删除特定键值 
 
+------------------------
 
 ### 第21章 ajax与Comet
 
@@ -53,6 +54,8 @@ WebGL是canvas的3D上下文，规范还比较新
 XMLHttpRequest 2级 定义了进度事件，其中progress事件有百分比API
 
 跨域技术：图像Ping,JSONP(最经典),Comet,Web Scokets等，目前接触得比较少，但鉴于面试很经常遇到，*需要整理*
+
+---
 
 ### 第22章 高级技巧
 
@@ -93,3 +96,6 @@ var obj2 = { prop:2,fn:function(){ return this.prop} };
 console.log(obj2.fn.mybind(obj1)()); //1
 ```
 
+定时器的高级使用
+JS单线程，故定时器的时间只能保证任务加到列队，重复的setTimeout能保证上一个任务执行完毕后再把下一次任务加到列队
+把大的任务分割（chunk）开来，浏览器容易及时响应用户
