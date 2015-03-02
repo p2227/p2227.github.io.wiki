@@ -99,3 +99,25 @@ console.log(obj2.fn.mybind(obj1)()); //1
 定时器的高级使用
 JS单线程，故定时器的时间只能保证任务加到列队，重复的setTimeout能保证上一个任务执行完毕后再把下一次任务加到列队
 把大的任务分割（chunk）开来，浏览器容易及时响应用户
+
+自定义事件
+用原生方法实现
+
+联想，《基于MVC》，用jQuery实现：
+
+```javascript
+    (function(){
+        var o = $({});
+        $.subscribe = function(){
+            o.bind.apply(o,arguments);
+        };
+
+        $.unsubscribe = function(){
+            o.unbind.apply(o,arguments);
+        };
+
+        $.publish = function() {
+            o.trigger.apply(o, arguments);
+        };
+    })(jQuery)
+```
