@@ -1,6 +1,6 @@
 在公司环境下使用github
 
-0. 背景
+### 背景
 
 * hw
 * win7
@@ -8,7 +8,7 @@
 * 假设你的用户名就是 `p2227` ,密码是 `mima`
 
 
-1. 使用代理
+### 使用代理
 
 网上流传的方法是 `git config --global http.proxy http://username:password@host.com`
 
@@ -18,7 +18,7 @@
 
 git协议的代理未找到，似乎要用工具去转协议
 
-2. 免每次输入用户密码
+### 免每次输入用户密码
 
 在与 `.gitconfig`文件同文件夹中，建立`.git-credentials`文件，可使用copy con 命令
 ```
