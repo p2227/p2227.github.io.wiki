@@ -1,6 +1,8 @@
-由于公司限制了github的提交，但是wiki的submit还是可以的，暂时把wiki作用随记处
 
 wiki目录
+
+### 关于github
+* [公司环境下使用github的方法](https://github.com/p2227/p2227.github.io/wiki/use-github-in-huawei)
 
 ### 读书笔记
 
