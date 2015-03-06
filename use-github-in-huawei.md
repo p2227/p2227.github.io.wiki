@@ -32,4 +32,5 @@ https://p2227:mima@github.com
 重新开cmd窗口
 
 
-
+### 加密保存的密码
+http://segmentfault.com/q/1010000002582224
