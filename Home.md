@@ -3,6 +3,7 @@ wiki目录
 
 ### 关于github
 * [公司环境下使用github的方法](./../use-github-in-huawei)
+* [搭建github博客](./../about-building-github-page-blog)
 
 ### 读书笔记
 
@@ -12,3 +13,4 @@ wiki目录
 
 ### 收集
 * [交互收集](./../UCD-collect)
+* [BUG收集](./../bug-collect)
