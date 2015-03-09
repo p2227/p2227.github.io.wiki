@@ -26,3 +26,13 @@
 1. 在特定目录，`jekyll new my-awesome-site`
 1. 安装python，我安装的是2.7.9。并且加入path变量 否则 打开网站会一片空白 参考[这里](http://jingyan.baidu.com/article/eb9f7b6da950c4869364e8f5.html)
 1. `jekyll serve` 然后打开 localhost:4000
+
+
+### 博客系统 Octopress 
+* gem install execjs
+* git clone https://github.com/imathis/octopress.git
+* cd octopress
+* gem install bundler
+* bundle config mirror.https://rubygems.org http://rubygems.org
+* bundler install
+* rake install
