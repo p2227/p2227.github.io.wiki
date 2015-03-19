@@ -16,9 +16,10 @@
 1. DevKit 目录运行 `ruby dk.rb init`
 1. 在 `ruby dk.rb install` 之后，如果提示 `Invalid configuration or no Rubies listed. Please fix 'config.yml' ...`则要在  `D:\ProgramDev\RailsInstaller\DevKit\config.yml` 中加入 **两行**的 `- D:/ProgramDev/RailsInstaller/Ruby2.0.0`
 1. 设置代理方法：设置环境变量 `HTTP_PROXY`，推荐用fiddler `set HTTP_PROXY=http://locahost:8888`
-1. 如果系统提示不能建立https连接，尝试使用http源（在hw环境，此步骤需要有代理） （PS：不知道http://ruby.taobao.org能不能访问，反正我的账号不能）
-   ```
+1. 如果系统提示不能建立https连接，尝试使用http源（在hw环境，此步骤需要有代理） （PS：不知道 http://ruby.taobao.org 能不能访问，反正我的账号不能）
+   ```javascript
        gem sources -r https://rubygems.org
+
        gem sources -a http://rubygems.org
    ```
 1. `gem install jekyll` 此步骤会因为网络问题失败很多次，请多次重试
