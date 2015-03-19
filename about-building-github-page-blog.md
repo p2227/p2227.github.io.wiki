@@ -18,8 +18,9 @@
 1. 设置代理方法：设置环境变量 `HTTP_PROXY`，推荐用fiddler `set HTTP_PROXY=http://locahost:8888`
 1. 如果系统提示不能建立https连接，尝试使用http源（在hw环境，此步骤需要有代理） 
    ```
-       gem sources -r http://rubygems.org
-       gem sources -a https://rubygems.org
+       gem sources -r https://rubygems.org
+       gem sources -a http://rubygems.org
+       gem sources -a http://ruby.taobao.com
    ```
 1. `gem install jekyll` 此步骤会因为网络问题失败很多次，请多次重试
 1. `jekyll --version` 校验是否安装成功
