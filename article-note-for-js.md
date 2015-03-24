@@ -124,4 +124,25 @@ JS单线程，故定时器的时间只能保证任务加到列队，重复的set
 [拖放](http://gh.p2227.com/m/drag/)
 
 ---
-### 第23章 离线应用，需要实践一下，结合离线缓存说不定能做出离线应用
+### 第23章 离线应用
+* navigator.onLine,  window的online事件，用LG旧手机测试有效
+* appcache 说是要配置mime type，但没配置也生效，也许tomcat默认是这样的
+* appcache verson 信息放在注释里即可   # VERSION 1.32
+* appcache 的版本更新后，要到下一次刷新页面才生效
+
+```javascript
+	window.addEventListener("load",function(){
+		if (window.applicationCache) {
+			window.applicationCache.addEventListener('updateready', function(e) {
+				if (window.applicationCache.status == window.applicationCache.UPDATEREADY) {
+					window.applicationCache.swapCache();
+					console.log("有新版本可更新，正在更新缓存:"+ new Date)
+					window.location.reload();
+				} else {
+					// Manifest didn't changed. Nothing new to server.
+				}
+			}, false);
+		};
+	},false);
+```
+
