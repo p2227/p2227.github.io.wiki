@@ -10,15 +10,13 @@
 
 ```
 Running "replace:development" (replace) task
-Warning: Destination is not defined! If you want to overwrite files, then make s
-ure to set overwrite: true. If you don't wish to overwrite, then make sure to se
-t a destination Use --force to continue.
+Warning: Destination is not defined! If you want to overwrite files, then make sure to set overwrite: true. If you don't wish to overwrite, then make sure to set a destination Use --force to continue.
 
 Aborted due to warnings.
 ```
 
 把错误google,发现几乎是在描述一个叫`grunt-text-replace`的包，意识到应该是名字冲突了
-
+修改`Gruntfile.js`
 ```javascript
   grunt.loadNpmTasks('grunt-replace');
   grunt.renameTask('replace','gruntReplace');
@@ -67,4 +65,4 @@ production.json
 }
 ```
 
-以后 if(__DEV__) 就说明是开发环境
+以后 if(``__DEV__``) 就说明是开发环境
