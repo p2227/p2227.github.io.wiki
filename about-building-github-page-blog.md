@@ -12,6 +12,7 @@
 
 1. 搭建ruby环境：推荐安装 [railsinstaller 3.0](http://railsinstaller.org/) ruby + rail + git + gem + DevKit 等一应俱全
 1. 参考 [这里](http://cxshun.iteye.com/blog/1924153) 和 [这里](http://www.cnblogs.com/purediy/archive/2013/03/07/2948892.html) 现在我的安装目录 是 `D:\ProgramDev\RailsInstaller`
+1. 2015-03-25 发现：这个目录不要太深，因为在搞sass的时候遇到目录太深文件不能生成的问题
 1. `D:\ProgramDev\RailsInstaller\Ruby2.0.0\setup_environment.bat` 运行这个脚本即可设置环境变量 
 1. DevKit 目录运行 `ruby dk.rb init`
 1. 在 `ruby dk.rb install` 之后，如果提示 `Invalid configuration or no Rubies listed. Please fix 'config.yml' ...`则要在  `D:\ProgramDev\RailsInstaller\DevKit\config.yml` 中加入 **两行**的 `- D:/ProgramDev/RailsInstaller/Ruby2.0.0`
