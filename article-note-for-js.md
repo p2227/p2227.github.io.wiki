@@ -146,3 +146,11 @@ JS单线程，故定时器的时间只能保证任务加到列队，重复的set
 	},false);
 ```
 
+---
+### 第24章 最佳实践
+少对dom交互，经常读取的dom一定要用变量储存起来
+JSLint的验证过程可以放在自动化构建中，ant可以，grunt,gulp也应该可以
+
+---
+### 第25章 新兴的API
+requestAnimationFrame 针对动画，不知道css3新兴的动画animation与之孰优孰劣
