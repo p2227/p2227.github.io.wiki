@@ -154,3 +154,6 @@ JSLint的验证过程可以放在自动化构建中，ant可以，grunt,gulp也�
 ---
 ### 第25章 新兴的API
 requestAnimationFrame 针对动画，不知道css3新兴的动画animation与之孰优孰劣
+Page Visibility ，浏览器窗口是否隐藏
+Geolocation 地理定位
+`File API`:
