@@ -154,6 +154,14 @@ JSLint的验证过程可以放在自动化构建中，ant可以，grunt,gulp也�
 ---
 ### 第25章 新兴的API
 requestAnimationFrame 针对动画，不知道css3新兴的动画animation与之孰优孰劣
+
 Page Visibility ，浏览器窗口是否隐藏
+
 Geolocation 地理定位
-`File API`:
+
+`File API`:基本读取，读取部分，拖放的文件`event.dataTransfer.files`
+blob url：指向该文件对象的路径
+xhr上传文件：xhr.send(data)中的data来源于new FormData()   则可以用data.append方法去增加file对象
+
+web计时：页面重定向次数
+web workers ：js多线程
