@@ -1,4 +1,4 @@
-利用github的代码库做一个博客 http://p2227.github.io
+利用github的代码库做一个博客 http://p2227.github.io/
 
 ### github上要处理的部分
 
@@ -16,18 +16,18 @@
 1. `D:\ProgramDev\RailsInstaller\Ruby2.0.0\setup_environment.bat` 运行这个脚本即可设置环境变量 
 1. DevKit 目录运行 `ruby dk.rb init`
 1. 在 `ruby dk.rb install` 之后，如果提示 `Invalid configuration or no Rubies listed. Please fix 'config.yml' ...`则要在  `D:\ProgramDev\RailsInstaller\DevKit\config.yml` 中加入 **两行**的 `- D:/ProgramDev/RailsInstaller/Ruby2.0.0`
-1. 设置代理方法：设置环境变量 `HTTP_PROXY`，推荐用fiddler `set HTTP_PROXY=http://locahost:8888`
-1. 如果系统提示不能建立https连接，尝试使用http源（在hw环境，此步骤需要有代理） （PS：不知道 http://ruby.taobao.org 能不能访问，反正我的账号不能）
+1. 设置代理方法：设置环境变量 `HTTP_PROXY`，推荐用fiddler `set HTTP_PROXY=http://locahost:8888/`
+1. 如果系统提示不能建立https连接，尝试使用http源（在hw环境，此步骤需要有代理） （PS：不知道 http://ruby.taobao.org/ 能不能访问，反正我的账号不能）
    ```javascript
-       gem sources -r https://rubygems.org
+       gem sources -r https://rubygems.org/
 
-       gem sources -a http://rubygems.org
+       gem sources -a http://rubygems.org/
    ```
 1. `gem install jekyll` 此步骤会因为网络问题失败很多次，请多次重试
 1. `jekyll --version` 校验是否安装成功
 1. 在特定目录，`jekyll new my-awesome-site`
 1. 安装python，我安装的是2.7.9。并且加入path变量 否则 打开网站会一片空白 参考[这里](http://jingyan.baidu.com/article/eb9f7b6da950c4869364e8f5.html)
-1. `jekyll serve` 然后打开 localhost:4000
+1. `jekyll serve` 然后打开 http://127.0.0.1:4000/
 
 
 ### 博客系统 Octopress 
@@ -35,6 +35,6 @@
 * git clone https://github.com/imathis/octopress.git
 * cd octopress
 * gem install bundler
-* bundle config mirror.https://rubygems.org http://rubygems.org
+* bundle config mirror.https://rubygems.org/ http://rubygems.org/
 * bundler install
 * rake install
