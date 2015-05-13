@@ -38,3 +38,6 @@
 * bundle config mirror.https://rubygems.org/ http://rubygems.org/
 * bundler install
 * rake install
+* ----发布系统---- 
+* bundle exec rake generate
+* rake deploy （注意，发布到master仅仅需要 `_deploy` 目录的东西，我们可以把整个源代码发布到source分支）
