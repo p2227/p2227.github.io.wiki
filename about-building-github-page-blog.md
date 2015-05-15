@@ -3,9 +3,7 @@
 ### github上要处理的部分
 
 * 建立一个叫 p2227.github.io 的 repository
-
-* master分支上的代码即是代码库
-
+* master分支上的代码即是主页
 * 想要独立域名，上传一个 CNAME 文件即可，内容为你的域名 如 `gh.p2227.com`
 
 ### 搭建本地环境
@@ -30,6 +28,12 @@
 1. `jekyll serve` 然后打开 http://127.0.0.1:4000/
 
 
+### jekyll themes
+http://jekyllthemes.org/themes/feeling-responsive/  
+http://jekyllthemes.org/themes/jekyll-clean/  
+http://jekyllthemes.org/themes/contrast/  
+
+
 ### 博客系统 Octopress 
 * gem install execjs
 * git clone https://github.com/imathis/octopress.git
@@ -41,3 +45,13 @@
 * ----发布系统---- 
 * bundle exec rake generate
 * rake deploy （注意，发布到master仅仅需要 `_deploy` 目录的东西，我们可以把整个源代码发布到source分支）
+
+
+### Octopress themes
+http://yanping.me/cn/  
+http://kaworu.github.io/octostrap3/index.html  
+http://www.lijinma.com/  
+http://www.johnkeith.us/  
+http://blog.justin.kelly.org.au/octopress-theme/ 告诉你怎么把默认的修改成他的样子  
+http://syui.github.io/  tag clound  
+http://jser.it/ Tag Cloud  
