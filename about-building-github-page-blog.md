@@ -45,6 +45,7 @@ http://jekyllthemes.org/themes/contrast/
 * ----发布系统---- 
 * bundle exec rake generate
 * rake deploy （注意，发布到master仅仅需要 `_deploy` 目录的东西，我们可以把整个源代码发布到source分支）
+* 以上`_deploy`目录是在_config.yml中配置的，配置项是`destination`
 
 
 ### Octopress themes
@@ -55,3 +56,9 @@ http://www.johnkeith.us/
 http://blog.justin.kelly.org.au/octopress-theme/ 告诉你怎么把默认的修改成他的样子  
 http://syui.github.io/  tag clound  
 http://jser.it/ Tag Cloud  
+部署方法 
+
+    $ cd octopress
+    $ git submodule add GIT_URL .themes/THEME_NAME
+    $ rake install['THEME_NAME']
+    $ rake generate
