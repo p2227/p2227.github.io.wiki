@@ -5,8 +5,10 @@ wiki目录
 * [公司环境下使用github的方法](./use-github-in-huawei)
 * [搭建github博客](./about-building-github-page-blog)
 
-### 读书笔记
+### 配置收集
+* [ubuntu 10.04配置开发环境](./setting-in-ubuntu)
 
+### 读书笔记
 * [JS 高级程序设计](./article-note-for-js)
 * [React学习教程](.//note-for-react)
 
